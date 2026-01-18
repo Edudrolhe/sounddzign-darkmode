@@ -1,0 +1,1 @@
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.1rem;border-radius:var(--radius-sm);border:1px solid var(--line);color:var(--contrast);background:#ff5a63;font-weight:700;box-shadow:var(--shadow);transition:transform .06s ease}.btn:hover{transform:translateY(-1px)}.ghost{background:transparent}.dark{background:var(--surface);color:var(--text)}

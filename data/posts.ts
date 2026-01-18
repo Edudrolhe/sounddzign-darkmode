@@ -1,0 +1,1 @@
+export const posts=[{id:'1',img:'/assets/post-1.png',title:'Como usar Drum Machine no Logic Pro X',tag:'DAW'},{id:'2',img:'/assets/post-2.png',title:'Como mixar guitarras com eficiência',tag:'Mixing'},{id:'3',img:'/assets/post-3.png',title:'O poder das harmonias na produção musical',tag:'Vox'}] as const

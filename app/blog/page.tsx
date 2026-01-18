@@ -1,0 +1,1 @@
+export default function BlogPage(){return (<div style={{maxWidth:'var(--maxw)',margin:'0 auto',padding:'60px 20px'}}><h1 className="section-title">Blog</h1><p className="section-sub">Em breve artigos completos sobre produção musical.</p></div>)}

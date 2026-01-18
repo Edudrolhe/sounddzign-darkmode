@@ -1,0 +1,1 @@
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}.card{display:grid;gap:.6rem;background:var(--surface);padding:18px;border-radius:var(--radius);border:1px solid var(--line)}.header{display:flex;align-items:center;gap:12px}.name{font-weight:700}.txt{color:var(--muted)}@media(max-width:900px){.grid{grid-template-columns:1fr}}

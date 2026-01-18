@@ -1,0 +1,1 @@
+export const testimonials=[{id:'1',name:'Peter Adams',avatar:'/assets/avatar-1.png',text:'Curso excelente. Aprendi muito.'},{id:'2',name:'Robert Fox',avatar:'/assets/avatar-3.png',text:'Aprendi bastante sobre produção musical. Obrigado!'},{id:'3',name:'Emily Smith',avatar:'/assets/avatar-2.png',text:'Conteúdo claro e direto. Ótimo!'}] as const

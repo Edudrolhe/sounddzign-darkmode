@@ -1,0 +1,1 @@
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}.body{padding:16px 18px}.title{font-weight:700;line-height:1.35;color:var(--text)}.meta{font-size:.85rem;color:var(--muted);margin-top:.35rem}
